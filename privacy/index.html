@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -32,13 +32,15 @@
 
     <p><strong>EMBRIN &mdash; AI Tarot</strong></p>
 
-    <p><strong>Effective date:</strong> December 7, 2026</p>
+    <p><strong>Effective date:</strong> December 20, 2026</p>
 
     <p>EMBRIN ("the App") is a tarot reading application that offers a Card of the Day experience and AI-generated interpretations of personal questions.</p>
 
     <p>This Privacy Policy explains what information we process, why we process it, how it is stored, and how you can request its deletion.</p>
 
-    <p>This Privacy Policy applies to the EMBRIN Android application, its web version available at ai-tarot-mvp.expo.app, and its official website, embrin.app.</p>
+    <p>This Privacy Policy applies to the EMBRIN Android application, its backend services, its public web placeholder at ai-tarot-mvp.expo.app, and its official website, embrin.app.</p>
+
+    <p>The public web placeholder does not currently provide interactive tarot readings.</p>
 
     <h2>1. Information Stored on Your Device</h2>
 
@@ -46,16 +48,16 @@
 
     <ul>
         <li>Your personal questions (Personal Question feature);</li>
-        <li>Tarot cards selected for your readings;</li>
+        <li>Tarot cards drawn for your readings;</li>
         <li>AI-generated interpretations of your personal questions;</li>
-        <li>Reading timestamps and internal reading identifiers.</li>
+        <li>Reading types, timestamps, and internal reading identifiers.</li>
     </ul>
 
-    <p>For the Card of the Day feature, the App stores the drawn card and associated reading metadata. Predefined interpretations are included in the App and are not stored separately as part of individual reading records.</p>
+    <p>The Card of the Day feature uses predefined interpretations included in the App. Information associated with individual Card of the Day readings is stored locally on your device.</p>
 
     <p>Reading information is stored using the device's application storage and is not automatically deleted after a fixed period.</p>
 
-    <p>In the web version, reading information is stored in your browser's local storage for the web application's domain and is not automatically deleted after a fixed period.</p>
+    <p>If you previously used an interactive web version of EMBRIN, reading information from that version may remain in your browser's local storage until you clear the relevant site data.</p>
 
     <p>The App does not provide user accounts or cloud synchronization of reading history.</p>
 
@@ -63,13 +65,13 @@
 
     <h2>2. AI-Generated Interpretations</h2>
 
-    <p>When you submit a Personal Question, the App transmits the text of your question and the selected tarot card identifier over HTTPS to our backend service.</p>
+    <p>When you submit a Personal Question, the App transmits the text of your question and the drawn tarot card identifier over HTTPS to our backend service.</p>
 
     <p>Our backend sends your question and relevant tarot card information to OpenAI, our AI service provider, to generate an interpretation.</p>
 
     <p>OpenAI processes this information to provide the requested AI functionality and maintain the security of its services.</p>
 
-    <p>We configure our API requests to disable the optional storage of response application state.</p>
+    <p>We configure our API requests to disable the optional storage of response application state. This setting does not eliminate all processing or retention by OpenAI.</p>
 
     <p>OpenAI may retain API content and related information for abuse monitoring for up to 30 days, unless longer retention is required under applicable law or other permitted circumstances.</p>
 
@@ -83,7 +85,7 @@
 
     <p>The Card of the Day feature uses predefined interpretations and does not require an AI request.</p>
 
-    <h2>3. Technical Information and Support Communications</h2>
+    <h2>3. Technical Information, Interpretation Reports, and Support Communications</h2>
 
     <h3>Technical information</h3>
 
@@ -99,7 +101,35 @@
 
     <p>This information may be processed to operate the services, diagnose technical problems, maintain security, and prevent abuse.</p>
 
+    <p>Our backend may temporarily process IP addresses, request counts, and expiration information in server memory for rate limiting and abuse prevention.</p>
+
     <p>The App does not integrate advertising, user-behavior analytics, or dedicated crash-reporting SDKs.</p>
+
+    <h3>Interpretation Reports</h3>
+
+    <p>The App includes an optional feature that allows you to report an AI-generated interpretation to the developer for review.</p>
+
+    <p>When you choose to submit an Interpretation Report, the App sends the following information over HTTPS to our backend:</p>
+
+    <ul>
+        <li>The text of your personal question;</li>
+        <li>The drawn tarot card identifier;</li>
+        <li>The AI-generated interpretation.</li>
+    </ul>
+
+    <p>A randomly generated technical request identifier is also transmitted to our backend and email delivery provider to help prevent duplicate report submissions.</p>
+
+    <p>Our backend uses Resend, an email delivery service, to deliver the report to a developer-managed Gmail mailbox.</p>
+
+    <p>The developer may review the report to investigate inappropriate, inaccurate, or otherwise problematic interpretations and improve the quality and safety of the App.</p>
+
+    <p>Reports are submitted only when you choose to use the reporting feature. The App does not automatically submit your readings to the developer through this feature.</p>
+
+    <p>The report does not include your email address, local reading identifier, or original reading timestamps as report fields.</p>
+
+    <p>Your IP address is not included in the report email generated by our backend. Service providers may independently process technical information associated with service requests and email delivery.</p>
+
+    <p>Please remember that submitting a report shares the contents of your question and interpretation with the developer and the service providers involved in delivering and storing the report.</p>
 
     <h3>Website visits</h3>
 
@@ -107,7 +137,9 @@
 
     <p>GitHub may process technical information associated with website visits, including IP addresses and browser information, to operate and protect its hosting services.</p>
 
-    <p>We do not use advertising trackers or behavioral analytics on our website.</p>
+    <p>Our public web placeholder is hosted through Expo / EAS Hosting.</p>
+
+    <p>We do not use advertising trackers or behavioral analytics on our website or public web placeholder.</p>
 
     <h3>Support communications</h3>
 
@@ -119,15 +151,15 @@
 
     <h2>4. Data Security</h2>
 
-    <p>The App communicates with our backend over HTTPS. Our backend also communicates with OpenAI over HTTPS.</p>
+    <p>The App communicates with our backend over HTTPS. Our backend communicates with OpenAI and Resend over HTTPS.</p>
 
-    <p>Reading information stored locally uses the device's application storage or the browser's local storage, as applicable. The App does not apply an additional layer of encryption to this stored information.</p>
+    <p>Reading information stored locally uses the device's application storage. The App does not apply an additional layer of encryption to this stored information.</p>
 
-    <p>We use access controls and account security measures to protect developer-managed information.</p>
+    <p>We use access controls and account security measures to protect developer-managed information, including support communications and Interpretation Reports.</p>
 
-    <p>Our backend does not maintain a separate database of user questions or readings.</p>
+    <p>Our backend does not maintain a separate database of user questions or readings. Interpretation Reports submitted by users are delivered through Resend and stored in a developer-managed Gmail mailbox.</p>
 
-    <p>Our application code is designed to avoid recording the contents of questions or interpretations in operational logs. Our infrastructure providers may generate automated technical and error diagnostics as part of their services.</p>
+    <p>Our application code is designed to avoid recording the contents of questions, interpretations, or reports in operational logs. Our infrastructure and email service providers may generate technical and error diagnostics as part of their services.</p>
 
     <p>No method of electronic storage or transmission can guarantee absolute security.</p>
 
@@ -139,7 +171,17 @@
 
     <p>You can remove locally stored application data through your Android device settings by clearing the App's storage or by uninstalling the App, subject to applicable device backup and transfer behavior.</p>
 
-    <p>For the web version, you can remove locally stored readings by clearing the site data for ai-tarot-mvp.expo.app in your browser settings.</p>
+    <p>If you previously used an interactive web version of EMBRIN, you can remove locally stored readings by clearing the site data for ai-tarot-mvp.expo.app in your browser settings.</p>
+
+    <h3>Interpretation Reports</h3>
+
+    <p>We aim to delete Interpretation Reports from the developer's Gmail mailbox within 90 days of receipt and retain them in that mailbox for no longer than 120 days, unless longer retention is required by law.</p>
+
+    <p>The developer performs manual retention reviews at least once every 30 days and permanently deletes reports within the applicable retention period, including removal from the mailbox's Trash folder.</p>
+
+    <p>Resend processes and retains email content and related delivery information according to its applicable service terms and retention practices.</p>
+
+    <p>The developer's retention period does not guarantee deletion of all residual copies maintained independently by external service providers.</p>
 
     <h3>Support communications</h3>
 
@@ -157,15 +199,17 @@
 
     <p>You may contact us at <a href="mailto:support@embrin.app">support@embrin.app</a> to request access to, correction of, or deletion of personal information held by the developer, as applicable.</p>
 
-    <p>Because the App does not maintain user accounts or associate readings with a registered user identity, we may need additional information to locate a particular communication.</p>
+    <p>Because the App does not maintain user accounts or associate readings with a registered user identity, we may need additional information to locate a particular report or communication.</p>
 
     <p>We may be unable to identify or retrieve information that cannot reasonably be associated with your request.</p>
+
+    <p>Where applicable, we will take appropriate steps to address requests involving information processed by our external service providers.</p>
 
     <p>The App does not require account registration and therefore does not provide an account deletion function.</p>
 
     <h2>6. Third-Party Service Providers</h2>
 
-    <p>We use the following external services to operate the App, provide support, and host our website:</p>
+    <p>We use the following external services to operate the App, deliver Interpretation Reports, provide support, and host our website:</p>
 
     <ul>
         <li>
@@ -174,11 +218,16 @@
             <a href="https://developers.openai.com/api/docs/guides/your-data">https://developers.openai.com/api/docs/guides/your-data</a>
         </li>
         <li>
-            <strong>Expo / EAS Hosting (powered by Cloudflare infrastructure):</strong> Operates our backend services and hosts the web version of the App.<br>
+            <strong>Expo / EAS Hosting (powered by Cloudflare infrastructure):</strong> Operates our backend services and hosts our public web placeholder.<br>
             <a href="https://expo.dev/privacy">https://expo.dev/privacy</a>
         </li>
         <li>
-            <strong>Google / Gmail:</strong> Stores developer-received support correspondence.<br>
+            <strong>Resend:</strong> Processes and delivers user-submitted Interpretation Reports to the developer.<br>
+            <a href="https://resend.com/legal/privacy-policy">https://resend.com/legal/privacy-policy</a><br>
+            <a href="https://resend.com/security/gdpr/">https://resend.com/security/gdpr/</a>
+        </li>
+        <li>
+            <strong>Google / Gmail:</strong> Stores developer-received support correspondence and Interpretation Reports.<br>
             <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
         </li>
         <li>
@@ -201,7 +250,7 @@
 
     <p>The App is not designed for children, and we do not knowingly collect personal information from children.</p>
 
-    <p>If you believe that a child has provided personal information through the App or its support channels, please contact us so that we can take appropriate action.</p>
+    <p>If you believe that a child has provided personal information through the App or its support or reporting channels, please contact us so that we can take appropriate action.</p>
 
     <p>The App is initially intended for English-speaking users in the United States.</p>
 
@@ -217,9 +266,11 @@
 
     <h2>9. Developer and Contact</h2>
 
-    <p>AI Tarot is developed and operated by an independent developer under the project name EMBRIN.</p>
+    <p>EMBRIN &mdash; AI Tarot is developed and operated by Ihar Antonik, an independent developer operating under the project name EMBRIN.</p>
 
     <p><strong>Application:</strong> EMBRIN &mdash; AI Tarot</p>
+
+    <p><strong>Legal operator:</strong> Ihar Antonik</p>
 
     <p><strong>Developer display name:</strong> EMBRIN</p>
 
